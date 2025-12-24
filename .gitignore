@@ -1,0 +1,11 @@
+# Ignore module folders as they are separate repos
+backend/
+frontend/
+
+# Docker volumes
+mysql_data/
+db_data/
+
+# OS files
+.DS_Store
+Thumbs.db
